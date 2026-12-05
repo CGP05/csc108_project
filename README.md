@@ -2,9 +2,9 @@
 
 ## Findings
 
-- **OLS slope (which was implemented from scratch): $393.87 in charges per 1 BMI unit** — charges is the dependent variable, BMI is the independent variable
-- **Mean charges: $14,735.41 in the southeast vs $12,346.94 in the southwest**
-- **0.52% of claims are over $50,000**
+- OLS slope (which was implemented from scratch): $393.87 in charges (dependent variable) per 1 BMI (independent variable) unit
+- Mean charges: $14,735.41 in the southeast vs $12,346.94 in the southwest
+- .52% of claims are over $50,000
 
 ## Requirements
 
